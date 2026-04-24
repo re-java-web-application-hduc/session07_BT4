@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+<h2>Chi tiết món ăn</h2>
+
+<p>Tên: <span th:text="${food.name}"></span></p>
+<p>Danh mục: <span th:text="${food.category}"></span></p>
+<p>Giá: <span th:text="${food.price}"></span></p>
+<p>Đường dẫn ảnh: <span th:text="${food.imagePath}"></span></p>
+
+<p style="color:green" th:text="${message}"></p>
+</body>
+</html>

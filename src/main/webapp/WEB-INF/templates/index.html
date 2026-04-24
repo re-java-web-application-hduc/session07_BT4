@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="/merchant/update-profile" method="POST">
+
+    <!-- Tên cửa hàng -->
+    <label>Tên cửa hàng:</label>
+    <input type="text" name="name" />
+
+    <!-- Số điện thoại -->
+    <label>Số điện thoại:</label>
+    <input type="text" name="phone" />
+
+    <!-- Trạng thái -->
+    <label>Đang mở cửa:</label>
+
+    <!-- Fix checkbox -->
+    <input type="hidden" name="active" value="false" />
+    <input type="checkbox" name="active" value="true" />
+
+    <button type="submit">Lưu thông tin</button>
+
+</form>
+<form th:action="@{/merchant/update-profile}"
+      th:object="${restaurantProfile}"
+      method="post">
+
+    <label>Tên cửa hàng:</label>
+    <input type="text" th:field="*{name}" />
+
+    <label>Số điện thoại:</label>
+    <input type="text" th:field="*{phone}" />
+
+    <label>Đang mở cửa:</label>
+    <input type="checkbox" th:field="*{active}" />
+
+    <button type="submit">Lưu thông tin</button>
+
+</form>
+</body>
+</html>
